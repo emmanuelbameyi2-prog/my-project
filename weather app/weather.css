@@ -1,0 +1,36 @@
+body {
+    background: #222;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card {
+    width: 500px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+input {
+    height: 40px;
+    width: 350px;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+button {
+    height: 60px;
+    width: 100px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: #ebfffc;
+}
+button:hover {
+    background: #d4f7f0;
+}
