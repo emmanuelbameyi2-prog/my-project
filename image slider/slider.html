@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Slider Carousel</title>
+  <link rel="stylesheet" href="slider.css" />
+</head>
+<body>
+  <main>
+    <section class="hero-title">
+      <h1>Responsive Image Slider Carousel</h1>
+      <p>Swipe, click, or let it slide automatically. This carousel includes controls, pagination dots, and a progress bar.</p>
+    </section>
+
+    <section class="carousel" aria-label="Image slider carousel">
+      <div class="slides" id="slides">
+        <article class="slide">
+          <img src="https://picsum.photos/id/1018/1200/700" alt="Mountain landscape at sunset" />
+          <div class="caption">
+            <h2>Sunset Mountain View</h2>
+            <p>Beautiful warm colors accentuate the peaks while the sky glows above the horizon.</p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="https://picsum.photos/id/1025/1200/700" alt="Close-up of a brown dog" />
+          <div class="caption">
+            <h2>Portrait of a Dog</h2>
+            <p>An expressive portrait with soft lighting, perfect for a cozy slider moment.</p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="https://picsum.photos/id/1043/1200/700" alt="Forest path and trees" />
+          <div class="caption">
+            <h2>Forest Pathway</h2>
+            <p>Feel the calm of a quiet trail winding through lush woodland scenery.</p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="https://picsum.photos/id/1056/1200/700" alt="Beach shoreline with waves" />
+          <div class="caption">
+            <h2>Ocean Shoreline</h2>
+            <p>Sea foam and golden light create a relaxing coastal atmosphere.</p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="https://picsum.photos/id/1069/1200/700" alt="City skyline at night" />
+          <div class="caption">
+            <h2>City Nightscape</h2>
+            <p>Vibrant city lights and reflections bring the night to life.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="controls">
+        <button id="prevBtn" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button id="nextBtn" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dots" id="dots"></div>
+      <div class="progress" id="progress"></div>
+    </section>
+
+    <div class="carousel-actions">
+      <button type="button" id="nextTextBtn">Next slide</button>
+    </div>
+  </main>
+<script src="slider.js"></script>
+</body>
+</html>

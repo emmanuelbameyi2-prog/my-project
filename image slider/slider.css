@@ -1,0 +1,185 @@
+:root {
+      --bg: #111;
+      --text: #fff;
+      --border: rgba(255, 255, 255, 0.15);
+      --accent: #ff6b6b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: "Inter", system-ui, sans-serif;
+      background: radial-gradient(circle at top, #2a2f45 0%, #111 55%);
+      color: var(--text);
+    }
+
+    .carousel {
+      width: min(90vw, 800px);
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.35);
+      background: #000;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.7s ease;
+      width: 500%;
+    }
+
+    .slide {
+      min-width: 100%;
+      position: relative;
+      color: #fff;
+    }
+
+    .slide img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .caption {
+      position: absolute;
+      left: 1.5rem;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      padding: 1rem 1.25rem;
+      border-radius: 18px;
+      backdrop-filter: blur(12px);
+      background: rgba(10, 14, 28, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .caption h2 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.2rem, 2vw, 2rem);
+    }
+
+    .caption p {
+      margin: 0;
+      color: #d1d5db;
+      line-height: 1.5;
+    }
+
+    .controls,
+    .dots {
+      position: absolute;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.25rem;
+      pointer-events: none;
+    }
+
+    .controls button {
+      pointer-events: auto;
+      border: none;
+      background: rgba(0, 0, 0, 0.48);
+      color: var(--text);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .controls button:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .controls button svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .dots {
+      bottom: 1rem;
+      justify-content: center;
+      gap: 0.75rem;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 0;
+    }
+
+    .dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .dot.active {
+      width: 18px;
+      height: 18px;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(255, 107, 107, 0.16);
+    }
+
+    .progress {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), #ff8d72);
+      width: 0;
+      transition: width 0.5s ease;
+    }
+
+    .carousel-actions {
+      display: flex;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    .carousel-actions button {
+      border: none;
+      background: linear-gradient(135deg, var(--accent), #ff8d72);
+      color: #111;
+      padding: 0.95rem 1.6rem;
+      border-radius: 999px;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 18px 40px rgba(255, 107, 107, 0.2);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .carousel-actions button:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+    }
+
+    .hero-title {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      letter-spacing: -0.04em;
+    }
+
+    .hero-title p {
+      margin: 0.75rem auto 0;
+      max-width: 620px;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
